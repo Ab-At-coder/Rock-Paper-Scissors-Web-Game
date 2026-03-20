@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+
+
+    <!-- Game Heading/Starting Line -->
+
+
+    <div class="game-intro">
+        <h1>ROCK! PAPER! SCISSORS!!!</h1>
+    </div>
+
+    
+    <!-- Result Box -->
+
+
+    <div class="result-container">
+        <p id="result-msg">Select one to move forward!</p>
+    </div>
+
+
+    <!-- Game Choices (Rock / Paper / Scissor) -->
+    
+
+    <div class="game-choice">
+        <div class="align-div">
+            <div class="choice" id="rock">
+                <i class="fa-solid fa-hand-back-fist"></i>
+            </div>
+            <div class="choice" id="paper">
+                <i class="fa-solid fa-hand"></i>
+            </div>
+            <div class="choice" id="scissor">
+                <i class="fa-solid fa-hand-scissors"></i>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- Score Board -->
+
+
+    <div class="score-board">
+        <div class="score">
+            <p id="user-score">0</p>
+            <p>You</p>
+        </div>
+        <div class="score">
+            <p id="comp-score">0</p>
+            <p>Computer</p>
+        </div>
+    </div>
+
+
+    <!-- Choice Display -->
+
+
+    <div class="choice-display">
+        <div class="display">
+            <p id="user-choice"></p>
+        </div>
+        <div class="display">
+            <p id="comp-choice"></p>
+        </div>
+    </div>
+
+
+    <!-- Refresh Page Button -->
+
+
+    <div class="refresh">
+        <p id="refresh">Click here to start new game!</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
